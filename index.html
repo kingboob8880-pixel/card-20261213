@@ -223,6 +223,9 @@
             .subtitle { font-size: 1em; line-height: 1.5; }
             .footer { font-size: 0.8em; }
         }
+        .title, .subtitle, .decorative-line, .footer { position: relative; z-index: 2; }
+        .particles, .heart, .sparkle { z-index: 0; }
+        .heart, .sparkle, .particle { pointer-events: none; }
     </style>
 </head>
 <body>
